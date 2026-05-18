@@ -1,0 +1,27 @@
+Vamos a empezar a organizar un poco:
+
+-IMAGENES:
+falta editar al hechicero para cambiar las transformaciones
+
+PARTE DE JS: 
+-Necesito hacer que las habilidades que sean un boost de algun campo las vuelvan a dejar como estaban al acabar el combate o al pasar unos cuantos turnos
+
+- PONER EL JS EN PÁGINAS APARTE
+
+Opción de compras, Opción de visualizar tus personajes
+
+Página de personaje: opción de personalizar teniendo diferentes opciones, como por ejemplo el tipo de armadura del caballero o el color de la túnica del mago (SOLO ESTÉTICO no más funcionalidades)
+
+Página de usuario: poner las estadísticas de partidas ganadas y perdidas experiencia ganada personaje mas usado  y con un ranking que se calcule con las partidas ganadas y perdidas que sea algo así como un pergamino viejo
+
+MAIN.PHP
+- En la página de personajes incluir botones que curen vida y estamina con los objetos que tienen
+
+COMBATE.PHP
+- sistema de turnos por el que cada vez que cambie un turno recargue en los dos usuarios conectados
+
+- cambiar el personaje2 con el constructor nuevo y los botones nuevos de druida y de hechicero con la asignacion de funciones para transformacion y farmearAura, también falta el fetch cada vez que ataque
+
+UPDATEPERSONAJES.PHP
+- falta druida de personaje1 y todos los de personaje2
+

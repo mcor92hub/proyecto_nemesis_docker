@@ -1,0 +1,24 @@
+services:
+  mi-php:
+    image: php:8.4-apache
+    build: .
+    ports:
+      - "8081:80"
+    environment:
+      - APP_PASSWORD=${DB_PASSWORD}
+      - APP_USER=${DB_USER}
+      - APP_DB_NAME=${DB_NAME}
+      - APP_HOST=${DB_HOST}
+    volumes:
+      - ./codigo/:/var/www/html
+  mi-mariadb:
+    image: mariadb:latest
+    volumes:
+      - ./sql:/docker-entrypoint-initdb.d
+    ports:
+      - "3307:3306"
+    environment:
+      - MARIADB_ROOT_PASSWORD=${DB_ROOT_PASSWORD}
+      - MARIADB_PASSWORD=${DB_PASSWORD}
+      - MARIADB_USER=${DB_USER}
+      - MARIADB_DATABASE=${DB_NAME}
